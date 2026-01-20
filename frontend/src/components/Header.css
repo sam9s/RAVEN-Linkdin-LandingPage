@@ -7,15 +7,17 @@
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
   border-bottom: 1px solid var(--border-subtle);
-  padding: 8px 7.6923%;
+  padding: 4px 7.6923%;
   z-index: 1000;
   transition: all 0.3s ease;
 }
 
 .header.scrolled {
-  background: rgba(0, 0, 0, 0.95);
-  padding: 6px 7.6923%;
-  border-bottom: 1px solid var(--border-medium);
+  background: rgba(0, 0, 0, 0.75);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  padding: 4px 7.6923%;
+  border-bottom: 1px solid rgba(255, 102, 0, 0.3);
 }
 
 .header-container {
@@ -24,6 +26,7 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
+  min-height: 50px;
 }
 
 .header-logo {
@@ -34,7 +37,7 @@
 }
 
 .logo-image {
-  height: 120px;
+  height: 110px;
   width: auto;
   object-fit: contain;
 }
