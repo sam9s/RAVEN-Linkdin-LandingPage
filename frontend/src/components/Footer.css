@@ -30,14 +30,7 @@
 .footer-brand {
   display: flex;
   flex-direction: column;
-  gap: 12px;
-}
-
-.footer-logo-image {
-  height: 45px;
-  width: auto;
-  object-fit: contain;
-  margin-bottom: 6px;
+  gap: 10px;
 }
 
 .footer-brand-name {
@@ -148,10 +141,6 @@
     flex-direction: column;
     align-items: flex-start;
     gap: 10px;
-  }
-
-  .footer-logo-image {
-    height: 38px;
   }
 
   .footer-brand-name {

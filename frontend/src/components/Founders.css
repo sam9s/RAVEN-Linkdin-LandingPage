@@ -10,14 +10,14 @@
 }
 
 .founders-header {
-  margin-bottom: 32px;
+  margin-bottom: 24px;
   max-width: 700px;
 }
 
 .founders-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
-  gap: 32px;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 24px;
 }
 
 .founder-card {
@@ -35,7 +35,7 @@
 
 .founder-image-container {
   width: 100%;
-  height: 280px;
+  height: 180px;
   background: linear-gradient(135deg, #0a0a0a 0%, #1a1a1a 100%);
   display: flex;
   align-items: center;
@@ -53,7 +53,7 @@
   background-image: 
     linear-gradient(rgba(255, 102, 0, 0.05) 1px, transparent 1px),
     linear-gradient(90deg, rgba(255, 102, 0, 0.05) 1px, transparent 1px);
-  background-size: 30px 30px;
+  background-size: 20px 20px;
   animation: slideGrid 20s linear infinite;
 }
 
@@ -62,14 +62,14 @@
     transform: translate(0, 0);
   }
   100% {
-    transform: translate(30px, 30px);
+    transform: translate(20px, 20px);
   }
 }
 
 .founder-image-placeholder {
-  width: 140px;
-  height: 140px;
-  border: 3px solid var(--brand-primary);
+  width: 90px;
+  height: 90px;
+  border: 2px solid var(--brand-primary);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -81,56 +81,60 @@
 
 .placeholder-initials {
   font-family: 'Mokoto', monospace;
-  font-size: 48px;
+  font-size: 32px;
   color: var(--brand-primary);
   font-weight: 700;
-  letter-spacing: 3px;
+  letter-spacing: 2px;
 }
 
 .founder-info {
-  padding: 24px;
+  padding: 16px;
 }
 
 .founder-name {
-  margin-bottom: 6px;
+  margin-bottom: 4px;
+  font-size: 18px;
 }
 
 .founder-title {
   color: var(--brand-primary);
-  font-size: 13px;
+  font-size: 11px;
   letter-spacing: 2px;
-  margin-bottom: 16px;
+  margin-bottom: 10px;
 }
 
 .founder-divider {
-  width: 40px;
+  width: 30px;
   height: 2px;
   background: var(--brand-primary);
-  margin: 12px 0;
+  margin: 8px 0;
 }
 
 .founder-bio {
   color: var(--text-secondary);
-  margin-bottom: 16px;
-  line-height: 1.6;
+  margin-bottom: 12px;
+  line-height: 1.5;
+  font-size: 13px;
 }
 
 .founder-contact {
   display: flex;
   flex-direction: column;
-  gap: 8px;
+  gap: 6px;
 }
 
 .contact-item {
   display: flex;
   align-items: center;
-  gap: 8px;
+  gap: 6px;
   color: var(--text-muted);
-  font-size: 12px;
+  font-size: 11px;
 }
 
 .contact-item svg {
   color: var(--brand-primary);
+  width: 14px;
+  height: 14px;
 }
 
 .contact-item a {
@@ -150,23 +154,23 @@
 
   .founders-grid {
     grid-template-columns: 1fr;
-    gap: 24px;
+    gap: 20px;
   }
 
   .founder-image-container {
-    height: 220px;
+    height: 160px;
   }
 
   .founder-image-placeholder {
-    width: 120px;
-    height: 120px;
+    width: 80px;
+    height: 80px;
   }
 
   .placeholder-initials {
-    font-size: 40px;
+    font-size: 28px;
   }
 
   .founder-info {
-    padding: 20px;
+    padding: 14px;
   }
 }

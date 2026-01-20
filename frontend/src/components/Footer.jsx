@@ -8,7 +8,6 @@ const Footer = () => {
       <div className="footer-container">
         <div className="footer-top">
           <div className="footer-brand">
-            <img src="/raven-logo.png" alt="RAVEN" className="footer-logo-image" />
             <h3 className="mokoto-text footer-brand-name">R.A.V.E.N. MULTIVERSE</h3>
             <p className="body-small footer-tagline">
               Building Autonomous Intelligence for Next-Gen Business

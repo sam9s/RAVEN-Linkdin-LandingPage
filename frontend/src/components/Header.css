@@ -7,14 +7,14 @@
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
   border-bottom: 1px solid var(--border-subtle);
-  padding: 12px 7.6923%;
+  padding: 8px 7.6923%;
   z-index: 1000;
   transition: all 0.3s ease;
 }
 
 .header.scrolled {
   background: rgba(0, 0, 0, 0.95);
-  padding: 10px 7.6923%;
+  padding: 6px 7.6923%;
   border-bottom: 1px solid var(--border-medium);
 }
 
@@ -29,18 +29,18 @@
 .header-logo {
   display: flex;
   align-items: center;
-  gap: 16px;
+  gap: 20px;
   cursor: pointer;
 }
 
 .logo-image {
-  height: 60px;
+  height: 80px;
   width: auto;
   object-fit: contain;
 }
 
 .logo-text {
-  font-size: 20px;
+  font-size: 28px;
   color: var(--text-primary);
   font-weight: 600;
 }
