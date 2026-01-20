@@ -27,7 +27,7 @@ const Header = () => {
       <div className="header-container">
         <div className="header-logo">
           <img src="/raven-logo.png" alt="RAVEN" className="logo-image" />
-          <span className="logo-text mokoto-text">RAVEN SOLUTIONS</span>
+          <span className="logo-text mokoto-text">R.A.V.E.N. S.O.L.U.T.I.O.N.S.</span>
         </div>
 
         <nav className={`header-nav ${isMobileMenuOpen ? 'mobile-open' : ''}`}>
