@@ -8,7 +8,7 @@ const StrategyAudit = () => {
       <div className="strategy-audit-container">
         <div className="audit-header">
           <h2 className="display-large audit-title">
-            The <span className="mokoto-text brand-text">R.A.V.E.N.</span> AI Strategy Audit
+            The <span className="mokoto-text brand-text">R.A.V.E.N</span> AI Strategy Audit
           </h2>
           <div className="accent-line"></div>
           <p className="body-large audit-subtitle">
@@ -101,8 +101,8 @@ const StrategyAudit = () => {
           </a>
         </div>
       </div>
-    </section>
-  );
+    </section>);
+
 };
 
 export default StrategyAudit;
