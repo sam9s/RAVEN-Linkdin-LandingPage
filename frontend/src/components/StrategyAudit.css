@@ -1,0 +1,188 @@
+.strategy-audit-section {
+  padding: 50px 7.6923%;
+  background: var(--bg-primary);
+  position: relative;
+}
+
+.strategy-audit-section::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--border-medium), transparent);
+}
+
+.strategy-audit-container {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.audit-header {
+  text-align: left;
+  margin-bottom: 32px;
+}
+
+.audit-title {
+  margin-bottom: 12px;
+}
+
+.audit-subtitle {
+  margin-top: 16px;
+  color: var(--text-secondary);
+}
+
+.audit-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  margin-bottom: 40px;
+}
+
+/* Process Section */
+.audit-process {
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  padding: 24px;
+}
+
+.process-title {
+  margin-bottom: 12px;
+  color: var(--text-primary);
+}
+
+.process-intro {
+  color: var(--text-secondary);
+  margin-bottom: 20px;
+  line-height: 1.6;
+}
+
+.process-steps {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.process-step {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+}
+
+.step-bullet {
+  width: 8px;
+  height: 8px;
+  background: var(--brand-primary);
+  border-radius: 50%;
+  margin-top: 6px;
+  flex-shrink: 0;
+}
+
+.step-content {
+  flex: 1;
+}
+
+.step-title {
+  color: var(--text-primary);
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.step-description {
+  color: var(--text-muted);
+  line-height: 1.5;
+}
+
+/* Benefits Section */
+.audit-benefits {
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  padding: 24px;
+}
+
+.benefits-title {
+  margin-bottom: 20px;
+  color: var(--text-primary);
+}
+
+.benefits-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.benefit-card {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+}
+
+.benefit-icon {
+  color: var(--brand-primary);
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.benefit-title {
+  color: var(--text-primary);
+  margin-bottom: 6px;
+}
+
+.benefit-description {
+  color: var(--text-muted);
+  line-height: 1.5;
+}
+
+/* Outcome Section */
+.audit-outcome {
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-left: 3px solid var(--brand-primary);
+  padding: 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 32px;
+}
+
+.outcome-content {
+  flex: 1;
+}
+
+.outcome-title {
+  margin-bottom: 8px;
+  color: var(--text-primary);
+}
+
+.outcome-description {
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+  .strategy-audit-section {
+    padding: 40px 20px;
+  }
+
+  .audit-content {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .audit-process,
+  .audit-benefits {
+    padding: 20px;
+  }
+
+  .audit-outcome {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+    padding: 20px;
+  }
+
+  .audit-outcome .btn-primary {
+    width: 100%;
+  }
+}
