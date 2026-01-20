@@ -8,9 +8,9 @@ const Footer = () => {
       <div className="footer-container">
         <div className="footer-top">
           <div className="footer-brand">
-            <h3 className="mokoto-text footer-brand-name">R.A.V.E.N. MULTIVERSE</h3>
-            <p className="body-small footer-tagline">
-              Building Autonomous Intelligence for Next-Gen Business
+            <h3 className="mokoto-text footer-brand-name">R.A.V.E.N. M.U.L.T.I.V.E.R.S.E</h3>
+            <p className="body-small footer-tagline">Building Autonomous Intelligence for Next-Generation Business
+
             </p>
           </div>
 
@@ -63,8 +63,8 @@ const Footer = () => {
           </p>
         </div>
       </div>
-    </footer>
-  );
+    </footer>);
+
 };
 
 export default Footer;
