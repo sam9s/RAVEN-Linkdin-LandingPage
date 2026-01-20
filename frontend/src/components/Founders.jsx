@@ -16,8 +16,8 @@ const Founders = () => {
       name: 'Sharad Bhutani',
       title: 'Co-Founder & COO',
       bio: 'Operational strategist scaling global automation models. Sharad drives business development and operational excellence, ensuring seamless deployment and client success across markets.',
-      location: 'Los Angeles, USA',
-      phone: null,
+      location: 'El Segundo, CA 90245, USA',
+      phone: '+1 (909) 734-6827',
       image: null, // Placeholder
     },
   ];
