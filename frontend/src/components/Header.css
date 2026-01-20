@@ -7,14 +7,14 @@
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
   border-bottom: 1px solid var(--border-subtle);
-  padding: 20px 7.6923%;
+  padding: 12px 7.6923%;
   z-index: 1000;
   transition: all 0.3s ease;
 }
 
 .header.scrolled {
   background: rgba(0, 0, 0, 0.95);
-  padding: 16px 7.6923%;
+  padding: 10px 7.6923%;
   border-bottom: 1px solid var(--border-medium);
 }
 
@@ -29,18 +29,18 @@
 .header-logo {
   display: flex;
   align-items: center;
-  gap: 12px;
+  gap: 16px;
   cursor: pointer;
 }
 
 .logo-image {
-  height: 40px;
+  height: 60px;
   width: auto;
   object-fit: contain;
 }
 
 .logo-text {
-  font-size: 24px;
+  font-size: 20px;
   color: var(--text-primary);
   font-weight: 600;
 }
@@ -48,7 +48,7 @@
 .header-nav {
   display: flex;
   align-items: center;
-  gap: 40px;
+  gap: 32px;
 }
 
 .nav-link {
@@ -56,7 +56,7 @@
   border: none;
   color: var(--text-muted);
   text-decoration: none;
-  font-size: 16px;
+  font-size: 13px;
   font-weight: 500;
   cursor: pointer;
   transition: color 0.3s ease;
@@ -80,15 +80,15 @@
 
 @media (max-width: 768px) {
   .header {
-    padding: 16px 20px;
+    padding: 12px 20px;
   }
 
   .logo-text {
-    font-size: 18px;
+    font-size: 16px;
   }
 
   .logo-image {
-    height: 32px;
+    height: 50px;
   }
 
   .mobile-menu-toggle {
@@ -102,8 +102,8 @@
     right: 0;
     background: rgba(0, 0, 0, 0.98);
     flex-direction: column;
-    padding: 32px 20px;
-    gap: 24px;
+    padding: 24px 20px;
+    gap: 20px;
     transform: translateX(100%);
     transition: transform 0.3s ease;
     border-bottom: 1px solid var(--border-subtle);
@@ -116,6 +116,6 @@
   .nav-link {
     width: 100%;
     text-align: left;
-    font-size: 18px;
+    font-size: 14px;
   }
 }
